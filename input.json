@@ -1,0 +1,32 @@
+{
+  "offerFor": "H & S SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+  "taxId": "",
+  "leasingSubject": "Ciągnik rolniczy",
+  "netPrice": 200000,
+  "leasingPeriodMonths": 35,
+  "showTotalPercentSummary": false,
+  "showGrossAmountColumn": true,
+  "calculation": [
+    {
+      "name": "Opłata wstępna",
+      "numberOfPayments": 1,
+      "netAmount": 30000
+    },
+    {
+      "name": "Pozostałe raty",
+      "numberOfPayments": 35,
+      "netAmount": 4564.98
+    },
+    {
+      "name": "Wartość wykupu",
+      "numberOfPayments": 1,
+      "netAmount": 42000
+    }
+  ],
+  "preparedBy": {
+    "name": "Multilease",
+    "phone": "785 501 468",
+    "email": "julia@emultilease.pl"
+  },
+  "outputFile": "oferta-leasingowa-ciagnik-rolniczy-17-06-2026.pdf"
+}
